@@ -1,6 +1,6 @@
 package com.serilum.easyelytratakeoff.events;
 
-import com.natamus.collective.functions.EntityFunctions;
+import com.serilum.collective.functions.EntityFunctions;
 import com.serilum.easyelytratakeoff.services.Services;
 import com.serilum.easyelytratakeoff.util.Util;
 import net.minecraft.core.BlockPos;

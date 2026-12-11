@@ -1,8 +1,8 @@
 package com.serilum.easyelytratakeoff;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectivePlayerEvents;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectivePlayerEvents;
 import com.serilum.easyelytratakeoff.events.ElytraEvent;
 import com.serilum.easyelytratakeoff.util.Reference;
 import net.fabricmc.api.ModInitializer;

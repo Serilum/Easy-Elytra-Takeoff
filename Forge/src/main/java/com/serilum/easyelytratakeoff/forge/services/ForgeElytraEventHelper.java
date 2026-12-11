@@ -1,6 +1,6 @@
 package com.serilum.easyelytratakeoff.forge.services;
 
-import com.natamus.collective.data.Constants;
+import com.serilum.collective.data.Constants;
 import com.serilum.easyelytratakeoff.services.helpers.ElytraEventHelper;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.entity.EquipmentSlot;

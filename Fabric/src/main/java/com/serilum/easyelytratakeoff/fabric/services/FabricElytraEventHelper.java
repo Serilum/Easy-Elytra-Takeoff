@@ -1,6 +1,6 @@
 package com.serilum.easyelytratakeoff.fabric.services;
 
-import com.natamus.collective.data.Constants;
+import com.serilum.collective.data.Constants;
 import com.serilum.easyelytratakeoff.services.helpers.ElytraEventHelper;
 import net.fabricmc.fabric.api.entity.event.v1.EntityElytraEvents;
 import net.minecraft.core.component.DataComponents;
